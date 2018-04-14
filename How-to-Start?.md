@@ -12,7 +12,7 @@
     
     cd [where you always coding]
 
-    git clone git@github.com:yxiao1996/RoboTop.git
+    git clone https://github.com/yxiao1996/RoboTop.git
 
 * compile the code with catkin_make:
 
